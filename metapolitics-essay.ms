@@ -599,7 +599,7 @@ Eliah Bures 2023
 .section
 .LP
 1976 förlorar Socialdemokraterna valet efter 44 år vid regeringsmakten.
-Folkhemstanken had uppnåt hegemoni,
+Folkhemstanken hade uppnått hegemoni,
 eller som Anders Frenander uttrycker saken:
 .QP
 .vs 12
