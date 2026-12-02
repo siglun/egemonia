@@ -417,7 +417,7 @@ Förmodligen kan ett sådant tillstånd vidmakthållas länge om en gynnsam salt
 .PP
 Det är ett annat problem som sannolikt är mer akut för Gramsci personligen än varför revolutionerna i väst misslyckades (trots att han var gift med en ryska och att han levt något år i Moskva).
 Mussolini tog makten 1922 och för jämnt ett sekel sedan, 1926, arresterades Gramsci, och sedan ägnade han sig åt sitt projekt så länge han orkade innan han avled i fängelset.
-Han måste funderat mycket på varför fascismen lyckades?
+Han måste ha funderat mycket på varför fascismen lyckades.
 .PP
 Gramsci tänker sig ett tillstånd liknande positionskriget vi diskuterade ovan.
 Vi har en progressiv kraft $A$ och en regressiv $B$ i balans så tillvida att ingen av dem kan ta makten.
